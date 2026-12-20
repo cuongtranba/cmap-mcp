@@ -51,14 +51,14 @@
     "contract:record": "bun run scripts/record-contract.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.6.0",
     "p-limit": "^7.3.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
-    "@modelcontextprotocol/client": "2.4.0",
+    "@biomejs/biome": "^2.6.11",
+    "@modelcontextprotocol/client": "2.6.0",
     "@types/bun": "^1.4.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
